@@ -2,9 +2,9 @@
 
 This project is for the production and documentation of tools and world-building for The Artificial Intelligence Initiative's 2018 ARG.
 
-```
+`
 If you are reading this and you are not on the dev team, then you are either cheating on our ARG (you scoundrel!) or you are impressed at our brilliance wish to see how we created our magnum opus (how flattering!).
-```
+`
 
 ## Programs
 1. Translator/encoder for Latin <-> Cyrillic
