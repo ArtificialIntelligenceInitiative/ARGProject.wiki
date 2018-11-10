@@ -9,7 +9,7 @@ If you are reading this and you are not on the dev team, then you are either che
 ## Programs
 1. [Translator for latin <-> cyrillic](https://github.com/ArtificialIntelligenceInitiative/ARGProject/wiki/Translator-documentation)
 2. [Embed data in an audio file](https://github.com/ArtificialIntelligenceInitiative/ARGProject/wiki/Audio-file-steganography-documentation)
-3. Embed data in an image file
+3. [Embed data in an image file](https://github.com/ArtificialIntelligenceInitiative/ARGProject/wiki/Image-file-steganography-documentation)
 
 ## Story outline / world-building
 
